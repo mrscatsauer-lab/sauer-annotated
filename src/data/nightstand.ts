@@ -16,6 +16,12 @@ export const nightstand: NightstandBook[] = [
     author: 'Megan Shade',
     log: [
       {
+        date: '2026-11-30',
+        chapter: 'Ch. 54',
+        comment: 'The attraction is there. But I still can’t accept it. She murdered his fiancée.',
+        note: 'or did she???',
+      },
+      {
         date: '2026-11-28',
         chapter: 'Ch. 38',
         comment: 'I spent Thanksgiving break reading. I have a lot to go over, but I’m saving it for the review. Let’s just say I’m hooked, and I like it a lot. The language isn’t a barrier anymore.',
