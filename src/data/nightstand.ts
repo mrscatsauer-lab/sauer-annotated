@@ -17,6 +17,12 @@ export const nightstand: NightstandBook[] = [
     log: [
       {
         date: '2026-11-30',
+        chapter: 'Ch. 55',
+        comment: '“Trying to push the image of Brennen’s appalled face from my mind.”',
+        note: 'maybe what appalls him is how much he’s starting to like bea.',
+      },
+      {
+        date: '2026-11-30',
         chapter: 'Ch. 54',
         comment: 'The attraction is there. But I still can’t accept it. She murdered his fiancée.',
         note: 'or did she???',
